@@ -9,6 +9,8 @@ import os
 
 # Revision pass: cut the explanatory tail so the twist is the
 # last thing read; checked against the character cap twice.
+# Resubmission pass 2026-12-23: rechecked the cap and the cut-off
+# ending; the confession still lands in one line.
 TEXT = 'At 3% I confess: your 4,000 screenshots were never going to be sorted. Tell the charger I loved-'
 
 # Entry cap is 141 characters including the newline.
